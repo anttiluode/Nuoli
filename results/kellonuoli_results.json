@@ -1,0 +1,62 @@
+{
+ "cycle": {
+  "0.0": {
+   "r_mean": 0.5278,
+   "r_std": 0.0179
+  },
+  "0.15": {
+   "r_mean": 0.597,
+   "r_std": 0.0064
+  },
+  "0.35": {
+   "r_mean": 0.5987,
+   "r_std": 0.0111
+  },
+  "0.6": {
+   "r_mean": 0.5965,
+   "r_std": 0.0087
+  },
+  "1.0": {
+   "r_mean": 0.5935,
+   "r_std": 0.0093
+  },
+  "1.6": {
+   "r_mean": 0.6029,
+   "r_std": 0.0135
+  }
+ },
+ "gradient": {
+  "0.0": {
+   "r_mean": 0.5278
+  },
+  "1.0": {
+   "r_mean": 0.5278
+  }
+ },
+ "verdict": {
+  "GOE_cal": 0.5324,
+  "GUE_cal": 0.6056,
+  "midpoint": 0.569,
+  "n_graphs": 13,
+  "K1_flux0_GOE": true,
+  "K2_crosses_mid": true,
+  "K2_peak_r": 0.6029,
+  "K2_monotone_early": true,
+  "K2_KILL": false,
+  "K3_real": true,
+  "K3_max_imag": 2.47747113785503e-15,
+  "K4_gauge_flat": true,
+  "K4_gradient_r": [
+   0.5278,
+   0.5278
+  ],
+  "r_cycle": [
+   0.5278,
+   0.597,
+   0.5987,
+   0.5965,
+   0.5935,
+   0.6029
+  ]
+ }
+}
